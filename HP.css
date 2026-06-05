@@ -1,0 +1,113 @@
+
+/* =====================================
+   📱 RESPONSIVE MOBILE (HP)
+===================================== */
+@media (max-width: 768px) {
+
+    /* ===== LOGIN PAGE ===== */
+    .login-wrapper {
+        flex-direction: column;
+        width: 90%;
+        min-height: auto;
+    }
+
+    .login-left {
+        width: 100%;
+        padding: 25px 20px;
+    } 
+
+    .login-right {
+        width: 100%;
+        padding: 25px 20px;
+    }
+
+    .login-left .brand-logo {
+        width: 80px;
+        height: 80px;
+        font-size: 30px;
+    }
+
+    /* ===== NAVBAR ===== */
+    .navbar {
+        flex-direction: column;
+        gap: 10px;
+        text-align: center;
+    }
+
+    /* ===== CONTAINER ===== */
+    .container {
+        padding: 15px;
+    }
+
+    /* ===== BANNER ===== */
+    .banner-promo {
+        height: 180px;
+    }
+
+    /* ===== GRID MENU (INI PALING PENTING 🔥) ===== */
+    .grid-menu {
+        grid-template-columns: 1fr; /* jadi 1 kolom */
+        gap: 15px;
+    }
+
+    /* ===== CARD MENU ===== */
+    .card-menu {
+        border-radius: 12px;
+    }
+
+    .card-body {
+        padding: 12px;
+    }
+
+    /* ===== GAMBAR MENU ===== */
+    .square {
+        height: 130px;
+    }
+
+    /* ===== BUTTON ===== */
+    .btn-order {
+        padding: 10px;
+        font-size: 14px;
+    }
+
+    .btn-primary {
+        padding: 12px;
+        font-size: 16px;
+    }
+
+} 
+
+@media screen and (max-width: 768px) {
+
+    .navbar-admin {
+        padding: 10px;
+        flex-wrap: nowrap;
+    }
+
+    .menu {
+        overflow-x: auto;          /* 🔥 bisa geser */
+        flex-wrap: nowrap;
+        gap: 10px;
+        width: 100%;
+        padding-bottom: 5px;
+    }
+
+    /* Hilangin scrollbar (opsional biar aesthetic) */
+    .menu::-webkit-scrollbar {
+        display: none;
+    }
+
+    .nav-link {
+        font-size: 13px;
+        padding: 6px 10px;
+        background: rgba(255,255,255,0.1);
+        border-radius: 6px;
+        flex-shrink: 0; /* 🔥 biar ga gepeng */
+    }
+
+    .btn-logout {
+        flex-shrink: 0;
+        padding: 6px 10px;
+    }
+
+}

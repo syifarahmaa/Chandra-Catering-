@@ -1,0 +1,38 @@
+/* =====================================
+   📱 NAVBAR ADMIN RESPONSIVE
+===================================== */
+@media screen and (max-width: 768px) {
+
+    .navbar-admin {
+        flex-direction: column;
+        align-items: flex-start;
+        padding: 12px;
+    }
+
+    .logo {
+        font-size: 18px;
+        margin-bottom: 10px;
+    }
+
+    .menu {
+        display: flex;
+        flex-direction: column;
+        width: 100%;
+        gap: 8px;
+    }
+
+    .menu a {
+        display: block;
+        width: 100%;
+        padding: 10px;
+        background: #1e3329;
+        border-radius: 6px;
+        text-align: center;
+        font-size: 14px;
+    }
+
+    .btn-logout {
+        background: #c93b1d !important;
+    }
+
+}
